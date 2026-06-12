@@ -30,7 +30,7 @@
     padding: 15px;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content:flex-start;
 }
 
 .sub-content {
@@ -41,11 +41,14 @@
 
 #advertisement {
     height: 120px;
-    width: 660px;
+    width: 656px;
     background-color: purple;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .row {
-    display: flex;
-    justify-content: space-between;
+    display:flex;
+    justify-content:space-around;
 }
